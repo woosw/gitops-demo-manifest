@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
       - name: gitops-demo
-        image: wiisik/gitops-demo:v1
+        image: wiisik/gitops-demo:v2
         ports:
         - containerPort: 5000
